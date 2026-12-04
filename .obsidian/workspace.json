@@ -4,119 +4,20 @@
     "type": "split",
     "children": [
       {
-        "id": "2dae16d004e22430",
+        "id": "8062ba9bd02b7ee7",
         "type": "tabs",
         "children": [
           {
-            "id": "cd4bf4c0fc6a2bb0",
+            "id": "3f4e6c2ccc57a174",
             "type": "leaf",
             "state": {
-              "type": "pdf",
-              "state": {
-                "file": "SistemasDistribuidos/CAPITULO_01.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "CAPITULO_01"
-            }
-          },
-          {
-            "id": "8c524606736e9025",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "SistemasDistribuidos/CAPITULO_02.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "CAPITULO_02"
-            }
-          },
-          {
-            "id": "dbd8edac972f1c07",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "SistemasDistribuidos/CAPITULO_03.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "CAPITULO_03"
-            }
-          },
-          {
-            "id": "7abd695b1f16489a",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "SistemasDistribuidos/CAPITULO_04.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "CAPITULO_04"
-            }
-          },
-          {
-            "id": "7e1d42edf787efd9",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "SistemasDistribuidos/CAPITULO_05.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "CAPITULO_05"
-            }
-          },
-          {
-            "id": "811cb15b08823a2c",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "SistemasDistribuidos/2do parcial/CAPITULO_06.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "CAPITULO_06"
-            }
-          },
-          {
-            "id": "4577a789be8afdf8",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "SistemasDistribuidos/2do parcial/CAPITULO_07.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "CAPITULO_07"
-            }
-          },
-          {
-            "id": "ac91465b1ea7db06",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "SistemasDistribuidos/2do parcial/CAPITULO_08.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "CAPITULO_08"
-            }
-          },
-          {
-            "id": "0c6666e389f4e483",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "SistemasDistribuidos/2do parcial/CAPITULO_09.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "CAPITULO_09"
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Nueva pestaña"
             }
           }
-        ],
-        "currentTab": 8
+        ]
       }
     ],
     "direction": "vertical"
@@ -189,8 +90,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "right": {
     "id": "febe18bd59b062ed",
@@ -325,19 +225,19 @@
       "agent-client:Open agent client": false
     }
   },
-  "active": "0c6666e389f4e483",
+  "active": "2c21863524a4fd0f",
   "lastOpenFiles": [
-    "SistemasDistribuidos/2do parcial/CAPITULO_08.pdf",
-    "SistemasDistribuidos/2do parcial/CAPITULO_07.pdf",
-    "SistemasDistribuidos/CAPITULO_07.pdf",
-    "SistemasDistribuidos/CAPITULO_06.pdf",
+    "Sin título.md",
+    "TOM/Adm3 - Un1 Teorías y Técnicas de Gestión-1.pdf",
+    "TOM/Adm3 - Un6 Gráficos de secuencia.pdf",
+    "TOM/Adm3 - Un7 Manuales administrativos.pdf",
+    "TOM/Casos practicos - Organigramas.pdf",
+    "TOM/ADMINISTRACIÓN III - Adm3 - Un4 Organigramas-1.pdf",
+    "TOM/ADMINISTRACIÓN III - Adm3 - Un3 Estructura de organización-1.pdf",
+    "TOM/ADMINISTRACIÓN III - Adm3 - Un2 Organización-2.pdf",
+    "SistemasDistribuidos/CAPITULO_01.pdf",
     "SistemasDistribuidos/2do parcial/CAPITULO_09.pdf",
     "SistemasDistribuidos/2do parcial/CAPITULO_06.pdf",
-    "SistemasDistribuidos/CAPITULO_05.pdf",
-    "SistemasDistribuidos/CAPITULO_04.pdf",
-    "SistemasDistribuidos/CAPITULO_03.pdf",
-    "SistemasDistribuidos/Distri.pdf",
-    "SistemasDistribuidos/CAPITULO_02.pdf",
     "SistemasDistribuidos/Unidad 5 - Tiempo y Estados Globales.md",
     "SistemasDistribuidos/16.3-16.5_Transacciones_anidadas_Bloqueos_Control_optimista_de_la_concurrencia.md",
     "SistemasDistribuidos/26092026.md",
