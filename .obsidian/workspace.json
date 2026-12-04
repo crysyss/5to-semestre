@@ -4,109 +4,119 @@
     "type": "split",
     "children": [
       {
-        "id": "3dc4af702449d16e",
+        "id": "2dae16d004e22430",
         "type": "tabs",
         "children": [
           {
-            "id": "e0d282c0420503b4",
+            "id": "cd4bf4c0fc6a2bb0",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "pdf",
               "state": {
-                "file": "F2/Unidad III.md",
-                "mode": "preview",
-                "source": false
+                "file": "SistemasDistribuidos/CAPITULO_01.pdf"
               },
-              "icon": "lucide-file",
-              "title": "Unidad III"
+              "icon": "lucide-file-text",
+              "title": "CAPITULO_01"
             }
           },
           {
-            "id": "b68ff379edfb7f34",
+            "id": "8c524606736e9025",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "pdf",
               "state": {
-                "file": "F2/Unidad IV.md",
-                "mode": "preview",
-                "source": false
+                "file": "SistemasDistribuidos/CAPITULO_02.pdf"
               },
-              "icon": "lucide-file",
-              "title": "Unidad IV"
+              "icon": "lucide-file-text",
+              "title": "CAPITULO_02"
             }
           },
           {
-            "id": "dd65f8026cfe7287",
+            "id": "dbd8edac972f1c07",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "pdf",
               "state": {
-                "file": "F2/Unidad V.md",
-                "mode": "preview",
-                "source": false
+                "file": "SistemasDistribuidos/CAPITULO_03.pdf"
               },
-              "icon": "lucide-file",
-              "title": "Unidad V"
+              "icon": "lucide-file-text",
+              "title": "CAPITULO_03"
             }
           },
           {
-            "id": "65574cbc25ac13f2",
+            "id": "7abd695b1f16489a",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "pdf",
               "state": {
-                "file": "F2/Formulario Unidades I y II.md",
-                "mode": "source",
-                "source": false
+                "file": "SistemasDistribuidos/CAPITULO_04.pdf"
               },
-              "icon": "lucide-file",
-              "title": "Formulario Unidades I y II"
+              "icon": "lucide-file-text",
+              "title": "CAPITULO_04"
             }
           },
           {
-            "id": "8bafc81eb073f5f0",
+            "id": "7e1d42edf787efd9",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "pdf",
               "state": {
-                "file": "F2/Formulario Unidad III.md",
-                "mode": "preview",
-                "source": false
+                "file": "SistemasDistribuidos/CAPITULO_05.pdf"
               },
-              "icon": "lucide-file",
-              "title": "Formulario Unidad III"
+              "icon": "lucide-file-text",
+              "title": "CAPITULO_05"
             }
           },
           {
-            "id": "1c39291cd6f727ba",
+            "id": "811cb15b08823a2c",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "pdf",
               "state": {
-                "file": "F2/Formulario Unidad IV.md",
-                "mode": "preview",
-                "source": false
+                "file": "SistemasDistribuidos/2do parcial/CAPITULO_06.pdf"
               },
-              "icon": "lucide-file",
-              "title": "Formulario Unidad IV"
+              "icon": "lucide-file-text",
+              "title": "CAPITULO_06"
             }
           },
           {
-            "id": "924dd0563b42e082",
+            "id": "4577a789be8afdf8",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "pdf",
               "state": {
-                "file": "F2/Formulario Unidad V.md",
-                "mode": "preview",
-                "source": false
+                "file": "SistemasDistribuidos/2do parcial/CAPITULO_07.pdf"
               },
-              "icon": "lucide-file",
-              "title": "Formulario Unidad V"
+              "icon": "lucide-file-text",
+              "title": "CAPITULO_07"
+            }
+          },
+          {
+            "id": "ac91465b1ea7db06",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "SistemasDistribuidos/2do parcial/CAPITULO_08.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "CAPITULO_08"
+            }
+          },
+          {
+            "id": "0c6666e389f4e483",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "SistemasDistribuidos/2do parcial/CAPITULO_09.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "CAPITULO_09"
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 8
       }
     ],
     "direction": "vertical"
@@ -165,7 +175,7 @@
             }
           },
           {
-            "id": "2726825fb19483be",
+            "id": "2c21863524a4fd0f",
             "type": "leaf",
             "state": {
               "type": "mk-path-view",
@@ -179,7 +189,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "right": {
     "id": "febe18bd59b062ed",
@@ -299,7 +310,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 298.4000244140625
+    "width": 271.199951171875
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -314,43 +325,44 @@
       "agent-client:Open agent client": false
     }
   },
-  "active": "71ae7f04bd5c3f11",
+  "active": "0c6666e389f4e483",
   "lastOpenFiles": [
-    "F2/Formulario Unidad V.md",
-    "F2/Unidad V.md",
-    "F2/Unidad IV.md",
+    "SistemasDistribuidos/2do parcial/CAPITULO_08.pdf",
+    "SistemasDistribuidos/2do parcial/CAPITULO_07.pdf",
+    "SistemasDistribuidos/CAPITULO_07.pdf",
+    "SistemasDistribuidos/CAPITULO_06.pdf",
+    "SistemasDistribuidos/2do parcial/CAPITULO_09.pdf",
+    "SistemasDistribuidos/2do parcial/CAPITULO_06.pdf",
+    "SistemasDistribuidos/CAPITULO_05.pdf",
+    "SistemasDistribuidos/CAPITULO_04.pdf",
+    "SistemasDistribuidos/CAPITULO_03.pdf",
+    "SistemasDistribuidos/Distri.pdf",
+    "SistemasDistribuidos/CAPITULO_02.pdf",
+    "SistemasDistribuidos/Unidad 5 - Tiempo y Estados Globales.md",
+    "SistemasDistribuidos/16.3-16.5_Transacciones_anidadas_Bloqueos_Control_optimista_de_la_concurrencia.md",
+    "SistemasDistribuidos/26092026.md",
+    "SistemasDistribuidos/Unidad 4 - Objetos Distribuidos e Invocación.md",
+    "SistemasDistribuidos/Unidad 3 - Comunicación entre Procesos.md",
+    "SistemasDistribuidos/Unidad 2 - Modelos de Sistemas.md",
+    "SistemasDistribuidos/Unidad 1 - Caracterización de los Sistemas Distribuidos.md",
+    "SistemasDistribuidos/Java.md",
+    "F2/Unidad II.md",
+    "F2/Unidad I.md",
     "F2/Formulario Unidades I y II.md",
+    "SistemasDistribuidos/2do parcial/2do parcial.md",
+    "F2/Formulario Unidad V.md",
     "F2/Formulario Unidad IV.md",
     "F2/Formulario Unidad III.md",
+    "F2/Unidad V.md",
+    "F2/Unidad IV.md",
     "F2/Unidad III.md",
-    "F2/Material de lectura Unidad 4.pdf",
     "F2/Formulario Unidad VI.md",
-    "F2/Material de Lectura Unidad V.pdf",
-    "F2/Material de lectura Unidad III.pdf",
-    "F2/Material de Lectura2 .pdf",
-    "F2/Material de lectura unidad 1.pdf",
-    "Marketing/Segundo parcial/Cap. 18 - Creación de Ventajas Competitivas - Págs. 536-546..pdf",
-    "Marketing/Segundo parcial/Cap. 17 - Marketing Digital - Págs. 496-518.pdf",
     "Marketing/Segundo parcial/Resumen Cap 16 - Venta Personal y Promocion de Ventas.md",
-    "Marketing/Segundo parcial/Cap. 16 - Venta Personal y Promoción de Ventas - Págs. 466-488..pdf",
-    "Marketing/Segundo parcial/Cap. 15 - Publicidad y Relaciones Públicas - Págs. 440-460.pdf",
-    "Marketing/Segundo parcial/Cap. 14 - Comunicación Integrada de Marketing - Págs. 414-429.pdf",
     "Marketing/Segundo parcial/Segundo parcial.md",
     "Marketing/Marketing.md",
     "Marketing/Primer parcial/Primer parcial.md",
     "Marketing/Primer parcial/Capítulo 8. Resumen Marketing.md",
     "Marketing/Primer parcial/Capítulo 5. Resumen Marketing.md",
-    "Marketing/Primer parcial/Capítulo 2. Resumen Marketing.md",
-    "Marketing/Primer parcial/Capítulo 1. Resumen Marketing.md",
-    "F2/Unidad VI.md",
-    "F2/Unidad II.md",
-    "F2/Formulario Unidad VII.md",
-    "F2/Unidad VII.md",
-    "LP3/Segundo Parcial/Segundo Parcial.md",
-    "SistemasDistribuidos/16.3-16.5_Transacciones_anidadas_Bloqueos_Control_optimista_de_la_concurrencia.md",
-    "SistemasDistribuidos/Unidad 5 - Tiempo y Estados Globales.md",
-    "SistemasDistribuidos/Unidad 4 - Objetos Distribuidos e Invocación.md",
-    "SistemasDistribuidos/Unidad 3 - Comunicación entre Procesos.md",
     "F2/Mejora de procesos para entregable 3 - Claude_files/thumbnail_SZTh.webp",
     "F2/Mejora de procesos para entregable 3 - Claude_files/thumbnail_004_SZTh.webp",
     "F2/Mejora de procesos para entregable 3 - Claude_files/thumbnail_003_SZTh.webp",

@@ -1,5 +1,6 @@
 {
   "cssTheme": "Encore",
   "accentColor": "#ff0000",
-  "theme": "system"
+  "theme": "system",
+  "showRibbon": true
 }
